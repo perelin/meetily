@@ -1,5 +1,7 @@
 # Agent Guide for Meetily
 
+> **Fork (`perelin/meetily` / Meetily P2):** Read [FORK.md](FORK.md) first before starting any work — always check `upstream/main` for updates to pull downstream before making changes.
+
 These instructions apply to AI coding agents working in this repository.
 
 ## Project Overview
